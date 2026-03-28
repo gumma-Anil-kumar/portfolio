@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Gumma Anil Kumar - Software Developer Portfolio">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <title>Gumma Anil Kumar | Portfolio</title>
+    
+    <style>
+        * {
+            font-family: 'Inter', sans-serif;
+        }
+        body {
+            background-color: #f8f9fa;
+        }
+        .navbar {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            box-shadow: 0 2px 20px rgba(0,0,0,0.1);
+            padding: 1rem 0;
+        }
+        .navbar-brand {
+            font-weight: 700;
+            color: white !important;
+            font-size: 1.5rem;
+        }
+        .nav-link {
+            color: rgba(255,255,255,0.9) !important;
+            font-weight: 500;
+            margin: 0 0.5rem;
+            transition: all 0.3s;
+        }
+        .nav-link:hover {
+            color: white !important;
+            transform: translateY(-2px);
+        }
+        .card {
+            border: none;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        .project-card {
+            height: 100%;
+            border-radius: 15px;
+            overflow: hidden;
+            border: 1px solid rgba(0,0,0,0.05);
+        }
+        .project-image {
+            height: 200px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 3rem;
+        }
+        .project-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .badge-tech {
+            background: #e9ecef;
+            color: #495057;
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            margin-right: 0.5rem;
+            margin-bottom: 0.5rem;
+            display: inline-block;
+        }
+        .section-title {
+            position: relative;
+            display: inline-block;
+            margin-bottom: 2rem;
+            font-weight: 700;
+            color: #2c3e50;
+        }
+        .section-title:after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: -10px;
+            width: 60px;
+            height: 4px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 2px;
+        }
+        .social-links a {
+            transition: all 0.3s;
+        }
+        .social-links a:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        .btn-primary {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border: none;
+            padding: 0.8rem 2rem;
+            border-radius: 10px;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+        }
+        .btn-outline-primary {
+            border: 2px solid #667eea;
+            color: #667eea;
+            padding: 0.8rem 2rem;
+            border-radius: 10px;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+        .btn-outline-primary:hover {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-color: transparent;
+            color: white;
+            transform: translateY(-2px);
+        }
+        .info-item {
+            padding: 0.8rem 0;
+            border-bottom: 1px solid #e9ecef;
+        }
+        .info-item:last-child {
+            border-bottom: none;
+        }
+        .contact-info i {
+            width: 30px;
+            color: #667eea;
+        }
+        footer {
+            background: #2c3e50;
+            color: white;
+            padding: 2rem 0;
+            margin-top: 4rem;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar Section -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <i class="fas fa-code me-2"></i>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#education">Education</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#skills">Skills</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#projects">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header Section -->
+    <div class="container mt-5" id="home">
+        <div class="text-center">
+            <div class="bg-white p-5 rounded-3 shadow-sm">
+                <h1 style="font-size: 3rem; font-weight: 700; color: #2c3e50; margin-bottom: 0.5rem; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">
+                    GUMMA ANIL KUMAR
+                </h1>
+                <p style="font-size: 1.2rem; color: #7f8c8d; margin-bottom: 1rem;">
+                    <i class="fas fa-map-marker-alt me-2"></i> GUNTUR, ANDHRA PRADESH, INDIA
+                    <span style="margin-left: 2rem;"><i class="fas fa-envelope me-2"></i> anilkumar.231261.231261@gmail.com</span>
+                </p>
+                
+                <!-- Social Links Container -->
+                <div class="social-links" style="display: flex; justify-content: center; gap: 2rem; margin-top: 1.5rem;">
+                    <!-- GitHub -->
+                    <a href="https://github.com/gumma-Anil-kumar" 
+                       target="_blank" 
+                       rel="noopener noreferrer"
+                       class="btn btn-outline-secondary rounded-pill px-4 py-2">
+                        <i class="fab fa-github me-2"></i>GitHub
+                    </a>
+                    
+                    <!-- LinkedIn -->
+                    <a href="https://www.linkedin.com/in/gumma-anil-kumar-32629726a" 
+                       target="_blank" 
+                       rel="noopener noreferrer"
+                       class="btn btn-outline-primary rounded-pill px-4 py-2">
+                        <i class="fab fa-linkedin me-2"></i>LinkedIn
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Profile Carousel Section -->
+    <!-- Profile Carousel Section -->
+<div class="container mt-5">
+    <div id="profileCarousel" class="carousel slide text-center" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <div class="bg-white p-5 rounded-3 shadow-sm">
+                    <!-- Your Photo Here -->
+                    <img class="rounded-circle shadow-1-strong mb-4" 
+                         src="{{ url_for('static', filename='images/myphoto.jpg') }}" 
+                         alt="Gumma Anil Kumar" 
+                         style="width: 150px; height: 150px; object-fit: cover; border: 4px solid #667eea;">
+                    
+                    <div class="row d-flex justify-content-center">
+                        <div class="col-lg-8">
+                            <h5 class="mb-3" style="color: #2c3e50;">Gumma Anil Kumar</h5>
+                            <p class="text-primary fw-bold mb-3">Software Developer</p>
+                            <p class="text-muted">
+                                <i class="fas fa-quote-left pe-2 text-primary"></i>
+                                A passionate software developer specializing in full-stack development with a focus on creating efficient, scalable, and user-friendly applications. Experienced in AI/ML integration and modern web technologies.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <!-- About Section -->
+    <div class="container mt-5" id="about">
+        <div class="row">
+            <div class="col-12">
+                <h2 class="section-title">About Me</h2>
+            </div>
+        </div>
+        <div class="card">
+            <div class="row g-0">
+                <div class="col-lg-6">
+                    <div class="card-body p-5">
+                        <h4 class="mb-4" style="color: #2c3e50;">Profile</h4>
+                        <p class="text-muted" style="line-height: 1.8;">Recent graduate with Computer Science And Engineering specialization in AI and ML, eager to leverage my experience in building responsive and scalable web applications. Skilled in full-stack software development with a passion for creating impactful solutions.</p>
+                    </div>
+                </div>
+                <div class="col-lg-6 bg-light">
+                    <div class="card-body p-5">
+                        <h4 class="mb-4" style="color: #2c3e50;">Basic Information</h4>
+                        <div class="info-item">
+                            <div class="row">
+                                <div class="col-sm-4 fw-bold text-primary">Age:</div>
+                                <div class="col-sm-8">23</div>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="row">
+                                <div class="col-sm-4 fw-bold text-primary">Email:</div>
+                                <div class="col-sm-8">anilkumar.231261@example.com</div>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="row">
+                                <div class="col-sm-4 fw-bold text-primary">Phone:</div>
+                                <div class="col-sm-8">+91 8688231261</div>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="row">
+                                <div class="col-sm-4 fw-bold text-primary">Address:</div>
+                                <div class="col-sm-8">Sangadigunta indira nagar colony 4th Lane, Guntur, India</div>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="row">
+                                <div class="col-sm-4 fw-bold text-primary">Languages:</div>
+                                <div class="col-sm-8">English, Hindi, Telugu</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Education Section -->
+    <div class="container mt-5" id="education">
+        <div class="row">
+            <div class="col-12">
+                <h2 class="section-title">Education</h2>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-body p-5">
+                <div class="row">
+                    <div class="col-md-8">
+                        <h4 class="text-primary">Undergraduate in CSE (AI & ML)</h4>
+                        <p class="text-muted mb-3">Vasireddy Venkatadri Institute of Technology</p>
+                        
+                        <h5 class="mt-4 mb-3" style="color: #2c3e50;">Projects Undertaken:</h5>
+                        <ul class="list-unstyled">
+                            <li class="mb-2"><i class="fas fa-check-circle text-primary me-2"></i> AI Time Table Generator</li>
+                            <li class="mb-2"><i class="fas fa-check-circle text-primary me-2"></i> Hackerrank Plagiarism Analyser</li>
+                            <li class="mb-2"><i class="fas fa-check-circle text-primary me-2"></i> Food Delivery App</li>
+                        </ul>
+                    </div>
+                    <div class="col-md-4 text-md-end">
+                        <span class="badge bg-primary p-3">CGPA:8.2</span>
+                        <span class="badge bg-primary p-3">percentage:76</span>
+                        <span class="badge bg-primary p-3">2022 - 2026</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Professional Skills Section -->
+    <div class="container mt-5" id="skills">
+        <div class="row">
+            <div class="col-12">
+                <h2 class="section-title">Professional Skills</h2>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-body p-5">
+                <div class="row">
+                    <div class="col-md-6">
+                        <p><i class="fas fa-database text-primary me-2"></i> <strong>Database Management Systems:</strong> MySQL, PostgreSQL, MongoDB, SQLite</p>
+                        <p><i class="fas fa-search text-primary me-2"></i> <strong>SQL Expertise:</strong> Advanced Queries, Joins, Subqueries, Views, Aggregations, Stored Procedures, Query Optimization</p>
+                        <p><i class="fas fa-code text-primary me-2"></i> <strong>Programming Languages:</strong> Python, Java, C, SQL</p>
+                        <p><i class="fab fa-python text-primary me-2"></i> <strong>Python Ecosystem:</strong> NumPy, Pandas, Matplotlib, Seaborn, Scikit-learn, FastAPI, Flask</p>
+                    </div>
+                    <div class="col-md-6">
+                        <p><i class="fas fa-globe text-primary me-2"></i> <strong>Web Technologies:</strong> HTML5, CSS3, JavaScript, React.js, Node.js, Flask, FastAPI</p>
+                        <p><i class="fas fa-tools text-primary me-2"></i> <strong>Development Tools:</strong> Git, VS Code, Jupyter Notebook, Postman, MS Excel, MS Word</p>
+                        <p><i class="fas fa-chart-bar text-primary me-2"></i> <strong>Business Intelligence:</strong> Power BI (Dashboard Design, DAX Formulas, Data Modeling, Report Management, KPI Tracking)</p>
+                        <p><i class="fas fa-users text-primary me-2"></i> <strong>Soft Skills:</strong> Problem Solving, Analytical Thinking, Team Collaboration, Communication, Time Management, Adaptability</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Projects Section -->
+    <!-- Projects Section -->
+<div class="container mt-5" id="projects">
+    <div class="row">
+        <div class="col-12">
+            <h2 class="section-title">My Projects</h2>
+        </div>
+    </div>
+    
+    <div class="row g-4">
+        <!-- Project 1: AI Time Table Generator -->
+        <div class="col-md-6 col-lg-4">
+            <div class="card project-card h-100">
+                <div class="project-image">
+                    <img src="{{ url_for('static', filename='images/project1.jpg') }}" alt="Project Screenshot">
+                </div>  <!-- ← THIS CLOSING TAG WAS MISSING! -->
+                <div class="card-body">
+                    <h5 class="card-title text-primary">NEP Timetable AI Genetic Algorithm</h5>
+                    <p class="card-text text-muted small">An intelligent timetable generator using Genetic Algorithm and AI to create optimal class schedules following NEP guidelines.</p>
+                    
+                    <div class="mt-3">
+                        <span class="badge-tech">Python</span>
+                        <span class="badge-tech">FASTAPI</span>
+                        <span class="badge-tech">AI/ML</span>
+                        <span class="badge-tech">Genetic Algorithm</span>
+                    </div>
+                    
+                    <div class="mt-4">
+                        <a href="https://github.com/gumma-Anil-kumar/NEP-Timetable-AI_Genetic_Algorithm" target="_blank" class="btn btn-outline-primary btn-sm">
+                            <i class="fab fa-github me-1"></i> Source Code
+                        </a>
+                        <span class="text-muted small ms-2">(Deployment Pending)</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Project 2: Hackerrank Plagiarism Analyser -->
+        <div class="col-md-6 col-lg-4">
+            <div class="card project-card h-100">
+                <div class="project-image">
+                    <img src="{{ url_for('static', filename='images/project2.jpg') }}" alt="Project Screenshot">
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title text-primary">Hackerrank Plagiarism Analyser</h5>
+                    <p class="card-text text-muted small">Automated tool to detect plagiarism in Hackerrank submissions using advanced code similarity algorithms and pattern matching.</p>
+                    
+                    <div class="mt-3">
+                        <span class="badge-tech">Python</span>
+                        <span class="badge-tech">NLP</span>
+                        <span class="badge-tech">FASTAPI</span>
+                    </div>
+                    
+                    <div class="mt-4">
+                        <a href="https://github.com/gumma-Anil-kumar/hackerrank-automation-plagiarism" target="_blank" class="btn btn-outline-primary btn-sm">
+                            <i class="fab fa-github me-1"></i> Source Code
+                        </a>
+                        <span class="text-muted small ms-2">(Deployment Pending)</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Project 3: Food Ordering Backend -->
+        <div class="col-md-6 col-lg-4">
+            <div class="card project-card h-100">
+                <div class="project-image">
+                    <img src="{{ url_for('static', filename='images/project3.jpg') }}" alt="Project Screenshot">
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title text-primary">Food Ordering Backend</h5>
+                    <p class="card-text text-muted small">RESTful API backend for food delivery platform with user authentication, order management, and payment integration.</p>
+                    
+                    <div class="mt-3">
+                        <span class="badge-tech">Node.js</span>
+                        <span class="badge-tech">Express</span>
+                        <span class="badge-tech">MongoDB</span>
+                        <span class="badge-tech">JWT</span>
+                    </div>
+                    
+                    <div class="mt-4">
+                        <a href="https://github.com/gumma-Anil-kumar/food-ordering-backend" target="_blank" class="btn btn-outline-primary btn-sm">
+                            <i class="fab fa-github me-1"></i> Source Code
+                        </a>
+                        <a href="https://food-ordering-backend.onrender.com/api-docs" target="_blank" class="btn btn-outline-primary btn-sm">
+                            <i class="fab fa-github me-1"></i> Live Demo
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Project 4: Food Ordering Frontend -->
+        <div class="col-md-6 col-lg-4">
+            <div class="card project-card h-100">
+                <div class="project-image">
+                    <img src="{{ url_for('static', filename='images/project3.jpg') }}" alt="Project Screenshot">
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title text-primary">Food Ordering Frontend</h5>
+                    <p class="card-text text-muted small">Interactive React frontend for food delivery app with responsive design, cart management, and real-time order tracking.</p>
+                    <div class="mt-3">
+                        <span class="badge-tech">React</span>
+                        <span class="badge-tech">Redux</span>
+                        <span class="badge-tech">HTML5</span>
+                        <span class="badge-tech">CSS3</span>
+                    </div>
+                    
+                    <div class="mt-4">
+                        <a href="https://github.com/gumma-Anil-kumar/food-ordering-frontend" target="_blank" class="btn btn-outline-primary btn-sm">
+                            <i class="fab fa-github me-1"></i> Source Code
+                        </a>
+                        <a href="https://food-ordering-frontend-eqvj.vercel.app/" target="_blank" class="btn btn-outline-primary btn-sm">
+                            <i class="fab fa-github me-1"></i> Live Demo
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--medicine remainder app-->
+        <div class="col-md-6 col-lg-4">
+            <div class="card project-card h-100">
+            <div class="project-image">
+            <img src="{{ url_for('static', filename='images/project4.png') }}" alt="Medicine Reminder App Screenshot">
+            </div>
+            <div class="card-body">
+                <h5 class="card-title text-primary">💊 Medicine Reminder Through E-mail</h5>
+                <p class="card-text text-muted small">Flask-based web app helping elderly people never miss medications. Sends email reminders with clickable confirmation buttons and tracks medicine intake history For their siblings or any relatives.</p>
+            
+                <div class="mt-3">
+                    <span class="badge-tech">Flask</span>
+                    <span class="badge-tech">Python</span>
+                    <span class="badge-tech">MongoDB Atlas</span>
+                    <span class="badge-tech">Bootstrap 5</span>
+                    <span class="badge-tech">APScheduler</span>
+                </div>
+            
+            <div class="mt-4">
+                <a href="https://github.com/gumma-Anil-kumar/medicine_remainder.git" target="_blank" class="btn btn-outline-primary btn-sm me-2">
+                    <i class="fab fa-github me-1"></i> Source Code
+                </a>
+                <a href="https://medicine-remainder-1.onrender.com" target="_blank" class="btn btn-outline-primary btn-sm">
+                            <i class="fab fa-github me-1"></i> Live Demo
+                        </a>
+            </div>
+        </div>
+    </div>
+</div>
+    </div>
+</div>
+    <!-- Contact Section -->
+    <div class="container mt-5" id="contact">
+        <div class="row">
+            <div class="col-12">
+                <h2 class="section-title">Get In Touch</h2>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="card-body p-5">
+                <div class="row">
+                    <div class="col-md-6">
+                        <h4 class="mb-4">Send a Message</h4>
+                        <form action="/sendemail/" method="POST">
+                            <div class="mb-4">
+                                <input class="form-control form-control-lg" type="text" name="name" placeholder="Your Name" required>
+                            </div>
+                            <div class="mb-4">
+                                <input class="form-control form-control-lg" type="text" name="Subject" placeholder="Subject" required>
+                            </div>
+                            <div class="mb-4">
+                                <input class="form-control form-control-lg" type="email" name="_replyto" placeholder="Your Email" required>
+                            </div>
+                            <div class="mb-4">
+                                <textarea class="form-control form-control-lg" name="message" placeholder="Your Message" rows="5" required></textarea>
+                            </div>
+                            <div class="d-flex gap-3">
+                                <button class="btn btn-primary btn-lg px-5" type="submit">
+                                    <i class="fas fa-paper-plane me-2"></i>Send
+                                </button>
+                                <a class="btn btn-outline-primary btn-lg px-5" href="{{ url_for('static', filename='Resume1.pdf') }}" target="_blank">
+                                    <i class="fas fa-download me-2"></i>Resume
+                                </a>
+                            </div>
+                        </form>
+                    </div>
+                    
+                    <div class="col-md-6">
+                        <div class="ps-md-5">
+                            <h4 class="mb-4">Contact Information</h4>
+                            <div class="contact-info">
+                                <p class="mb-4">
+                                    <i class="fas fa-map-marker-alt fa-fw me-3 text-primary"></i>
+                                    Sangadigunta Indira Nagar Colony 4th Lane<br>Guntur, India
+                                </p>
+                                <p class="mb-4">
+                                    <i class="fas fa-phone fa-fw me-3 text-primary"></i>
+                                    +91 8688231261
+                                </p>
+                                <p class="mb-4">
+                                    <i class="fas fa-envelope fa-fw me-3 text-primary"></i>
+                                    anilkumar.231261@example.com
+                                </p>
+                                
+                                <div class="mt-5">
+                                    <h5 class="mb-3">Follow Me</h5>
+                                    <div class="d-flex gap-3">
+                                        <a href="https://github.com/gumma-Anil-kumar" target="_blank" class="btn btn-outline-secondary rounded-circle p-3">
+                                            <i class="fab fa-github"></i>
+                                        </a>
+                                        <a href="https://www.linkedin.com/in/gumma-anil-kumar-32629726a" target="_blank" class="btn btn-outline-primary rounded-circle p-3">
+                                            <i class="fab fa-linkedin-in"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container text-center">
+            <p class="mb-3">© 2026 Gumma Anil Kumar. All rights reserved.</p>
+            <p class="small text-white-50 mb-0">
+                <i class="fas fa-code me-2"></i>Built with Flask and Bootstrap
+            </p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+</body>
+</html>
